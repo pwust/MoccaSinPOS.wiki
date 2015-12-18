@@ -11,3 +11,5 @@ _Python 3.x_, _wxPython Phoenix_, Languages shall be English and German.
 Project development is done using Jetbrain's _PyCharm_ IDE.
 
 The project will be released under _GPLv2_.
+
+[[view latest releases|latest-Release]]
