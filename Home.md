@@ -7,3 +7,7 @@ It is intended to replace an older closed source version using 16bit _Toolbook_ 
 Data is stored in _SQLite_, but full compatibility for flat text files of the old solution shall be kept.
 
 _Python 3.x_, _wxPython Phoenix_, Languages shall be English and German.
+
+Project development is done using Jetbrain's _PyCharm_ IDE.
+
+The project will be released under _GPLv2_.
