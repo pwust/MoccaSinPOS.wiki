@@ -12,4 +12,7 @@ Project development is done using Jetbrain's _PyCharm_ IDE.
 
 The project will be released under _GPLv2_.
 
-[[view latest release dates|latest-Releases]]
+***
+
+- [[view latest release dates|latest-Releases]]
+- [[Tools for data of legacy POS|Reporting-legacy-tools]]
